@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Posada La Familia</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Additional font for boutique vibe -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Site Styles -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Header with navigation -->
+    <header>
+      <div class="container nav-container">
+        <!-- Boutique logo: we display the logo image instead of plain text -->
+        <img src="logo.jpg" alt="Hotel Posada La Familia" class="logo-img">
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#about">Nosotros</a></li>
+            <li><a href="#habitaciones">Habitaciones</a></li>
+            <li><a href="#services">Servicios</a></li>
+            <li><a href="#gallery">Galería</a></li>
+            <li><a href="#reservations">Reservas</a></li>
+            <li><a href="#map">Ubicación</a></li>
+            <li><a href="#payment">Pago</a></li>
+            <li><a href="#contact">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero section with banner image -->
+    <section id="hero" class="hero">
+      <img src="72b49666-07c2-4aec-b463-e4a62897c55e.png" alt="Hotel Posada La Familia" class="hero-image">
+      <div class="hero-overlay">
+        <h2>Bienvenidos a Hotel Posada La Familia</h2>
+        <p>Tu refugio familiar en San Luis Potosí</p>
+        <a href="#reservations" class="btn-primary">Reservar Ahora</a>
+      </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Sobre Nosotros</h2>
+        <p>
+          Tu lugar de descanso en Tamasopo, La Huasteca Potosina.
+          Ambiente familiar, atención cálida y una ubicación ideal para visitar las cascadas y ríos de la región.
+        </p>
+      </div>
+    </section>
+
+    <!-- Habitaciones section (con detalles personalizados) -->
+    <section id="habitaciones" class="section">
+      <div class="container">
+        <h2>Nuestras habitaciones</h2>
+        <p>
+          En Hotel Posada La Familia contamos con habitaciones para parejas, familias y grupos, todas diseñadas para ofrecer un descanso cómodo y una estancia agradable.
+        </p>
+        <div class="habitaciones-grid">
+          <!-- Habitación Sencilla King -->
+          <article class="card">
+            <h3>Habitación Sencilla King</h3>
+            <p>
+              Habitación ideal para parejas. Cuenta con una cama King muy cómoda, baño privado, ventilador o aire acondicionado y Wi-Fi.
+            </p>
+            <ul>
+              <li>Ocupación máxima: 2 personas</li>
+              <li>1 cama King</li>
+              <li>Baño privado</li>
+              <li>Wi-Fi incluido</li>
+            </ul>
+            <p class="precio-desde"><strong>Desde $800 MXN por noche</strong></p>
+          </article>
+          <!-- Habitación Doble Queen -->
+          <article class="card">
+            <h3>Habitación Doble Queen</h3>
+            <p>
+              Perfecta para familias pequeñas o grupos de hasta 4 personas. Cuenta con dos camas Queen, baño privado, ventilador o aire acondicionado y Wi-Fi.
+            </p>
+            <ul>
+              <li>Ocupación máxima: 4 personas</li>
+              <li>2 camas Queen</li>
+              <li>Baño privado</li>
+              <li>Wi-Fi incluido</li>
+            </ul>
+            <p class="precio-desde"><strong>Desde $1,100 MXN por noche</strong></p>
+          </article>
+          <!-- Habitación Familiar para 5 Personas -->
+          <article class="card">
+            <h3>Habitación Familiar para 5 Personas</h3>
+            <p>
+              Ideal para grupos o familias más grandes. Espaciosa y cómoda, con varias camas distribuidas para asegurar un descanso adecuado.
+            </p>
+            <ul>
+              <li>Ocupación máxima: 5 personas</li>
+              <li>2 camas Queen + 1 cama Individual</li>
+              <li>Baño privado</li>
+              <li>Wi-Fi incluido</li>
+            </ul>
+            <p class="precio-desde"><strong>Desde $1,400 MXN por noche</strong></p>
+          </article>
+          <!-- Habitación Doble Matrimonial -->
+          <article class="card">
+            <h3>Habitación Doble Matrimonial</h3>
+            <p>
+              Una opción cómoda y económica para familias pequeñas o dos parejas. Cuenta con dos camas matrimoniales y todas las comodidades esenciales.
+            </p>
+            <ul>
+              <li>Ocupación máxima: 4 personas</li>
+              <li>2 camas Matrimoniales</li>
+              <li>Baño privado</li>
+              <li>Wi-Fi incluido</li>
+            </ul>
+            <p class="precio-desde"><strong>Desde $1,100 MXN por noche</strong></p>
+          </article>
+          <!-- Suite Familiar con Cocineta -->
+          <article class="card">
+            <h3>Suite Familiar con Cocineta</h3>
+            <p>
+              Amplio departamento perfecto para grupos de 5 a 6 personas. Incluye cocineta completa, área para convivir, varias camas y un ambiente privado y cómodo.
+            </p>
+            <ul>
+              <li>Ocupación máxima: 5–6 personas</li>
+              <li>2 camas Queen + 1 cama Individual</li>
+              <li>Cocineta equipada</li>
+              <li>Porche privado</li>
+              <li>Baño privado</li>
+            </ul>
+            <p class="precio-desde"><strong>Desde $1,500 MXN por noche</strong></p>
+          </article>
+          <!-- Suite King para Pareja -->
+          <article class="card">
+            <h3>Suite King para Pareja</h3>
+            <p>
+              Suite perfecta para parejas que buscan una estancia más privada y cómoda. Cuenta con una cama King, cocineta completa y un porche exclusivo.
+            </p>
+            <ul>
+              <li>Ocupación máxima: 2 personas</li>
+              <li>1 cama King</li>
+              <li>Cocineta equipada</li>
+              <li>Porche privado</li>
+              <li>Baño privado</li>
+            </ul>
+            <p class="precio-desde"><strong>Desde $1,500 MXN por noche</strong></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services section -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <h2>Servicios y amenidades</h2>
+        <p>
+          Queremos que tu estancia sea lo más cómoda y placentera posible. Además de nuestras habitaciones,
+          contamos con los siguientes servicios para todos nuestros huéspedes:
+        </p>
+        <div class="services-grid">
+          <div class="service-item">🅿️ Estacionamiento para huéspedes</div>
+          <div class="service-item">📶 Wi‑Fi gratuito en áreas comunes y habitaciones</div>
+          <div class="service-item">🌿 Áreas verdes y espacios para descansar</div>
+          <div class="service-item">🧺 Servicio de lavandería (con costo adicional)</div>
+          <div class="service-item">🍳 Desayuno disponible bajo petición</div>
+          <div class="service-item">👨‍👩‍👧‍👦 Atención familiar y trato personalizado</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery section -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <h2>Galería</h2>
+        <p>
+          Conoce nuestras instalaciones y alrededores. Próximamente podrás ver fotos profesionales de nuestras habitaciones y servicios.
+        </p>
+        <div class="gallery-grid">
+          <!-- Utilizamos imágenes de ejemplo; reemplázalas con tus fotos profesionales -->
+          <div class="gallery-item">
+            <img src="72b49666-07c2-4aec-b463-e4a62897c55e.png" alt="Habitación 1">
+          </div>
+          <div class="gallery-item">
+            <img src="72b49666-07c2-4aec-b463-e4a62897c55e.png" alt="Habitación 2">
+          </div>
+          <div class="gallery-item">
+            <img src="72b49666-07c2-4aec-b463-e4a62897c55e.png" alt="Áreas comunes">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservations section with multiple booking options -->
+    <section id="reservations" class="section">
+      <div class="container">
+        <h2>Reservas</h2>
+        <p>
+          Para reservar en Hotel Posada La Familia puedes contactarnos directamente por WhatsApp, llamada telefónica o mediante el formulario de contacto. Muy pronto habilitaremos también las reservas en línea con calendario de disponibilidad en tiempo real.
+        </p>
+        <div class="reserva-opciones">
+          <div class="reserva-card">
+            <h3>Reservar por WhatsApp</h3>
+            <p>Escríbenos por WhatsApp para cotizar, verificar disponibilidad y confirmar tu reserva.</p>
+            <a href="https://wa.me/524443064364?text=Hola,%20quiero%20informes%20y%20reservar%20en%20Hotel%20Posada%20La%20Familia" class="btn-primary" target="_blank" rel="noopener">Enviar mensaje</a>
+          </div>
+          <div class="reserva-card">
+            <h3>Reservar por teléfono</h3>
+            <p>Si lo prefieres, también podemos ayudarte por llamada. Con gusto te apoyamos a elegir la habitación ideal para tu estancia.</p>
+            <p><strong>Teléfono:</strong> +52 444 306 4364</p>
+          </div>
+          <div class="reserva-card">
+            <h3>Reservar por formulario</h3>
+            <p>Puedes enviarnos tus fechas tentativas y número de personas desde el formulario de contacto. Te responderemos para confirmar disponibilidad.</p>
+            <a href="#contact" class="btn-secondary">Ir al formulario de contacto</a>
+          </div>
+        </div>
+        <!-- ESPACIO PARA EL SISTEMA DE RESERVAS EN LÍNEA (KOALENDAR) -->
+        <!-- Cuando ya tengas creada tu página de reservas en Koalendar, descomenta el bloque de abajo y reemplaza el enlace con el tuyo. -->
+        <!--
+        <h3>Reservar en línea</h3>
+        <p>
+          También puedes reservar directamente desde nuestro sistema en línea seleccionando la fecha y habitación disponibles en el siguiente calendario:
+        </p>
+        <div class="embed-wrapper">
+          <iframe src="https://koalendar.com/e/your-booking-page?embed=true" width="100%" height="800" frameborder="0" title="Reservas Koalendar" allowfullscreen></iframe>
+        </div>
+        <div class="embed-wrapper">
+          <iframe src="https://calendar.google.com/calendar/embed?src=tu_calendario_publico%40gmail.com&ctz=America%2FMonterrey" style="border: 0" width="100%" height="600" frameborder="0" scrolling="no" title="Disponibilidad"></iframe>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- Location section -->
+    <section id="map" class="section section-alt">
+      <div class="container">
+        <h2>Ubicación</h2>
+        <p>Encuéntranos en Tamasopo, San Luis Potosí. A continuación puedes ver nuestra ubicación en el mapa.</p>
+        <div class="map-wrapper">
+          <!-- Sustituye el valor de src con el código de inserción de tu Google Maps -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3731.036217868778!2d-100.00000000000001!3d22.000000000000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sHotel%20Posada%20La%20Familia!5e0!3m2!1ses-419!2smx!4v0000000000"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación del hotel"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Payment section -->
+    <section id="payment" class="section">
+      <div class="container">
+        <h2>Pago en línea</h2>
+        <p>Realiza el pago de tu reserva de forma segura. Utilizamos servicios de pago confiables para garantizar tu tranquilidad.</p>
+        <p><strong>Próximamente:</strong> activaremos el pago en línea. Por ahora, puedes contactarnos para realizar el pago mediante transferencia o en recepción.</p>
+        <a href="#contact" class="btn-primary">Contactar para Pago</a>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2>Contacto</h2>
+        <p>¿Tienes dudas o necesitas asistencia personalizada? Ponte en contacto con nosotros mediante el siguiente formulario o llámanos directamente.</p>
+        <div class="contact-grid">
+          <form action="https://formspree.io/f/your-form-id" method="POST" class="contact-form">
+            <input type="hidden" name="_subject" value="Nueva solicitud de reserva" />
+            <div class="form-group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" required />
+            </div>
+            <div class="form-group">
+              <label for="checkin">Fecha de llegada</label>
+              <input type="date" id="checkin" name="checkin" required />
+            </div>
+            <div class="form-group">
+              <label for="checkout">Fecha de salida</label>
+              <input type="date" id="checkout" name="checkout" required />
+            </div>
+            <div class="form-group full-width">
+              <label for="mensaje">Mensaje / Solicitudes especiales</label>
+              <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Enviar Consulta</button>
+          </form>
+          <div class="contact-info">
+            <h3>Datos de contacto</h3>
+            <p><strong>Dirección:</strong> Calle Los Bravo 110, Tamasopo, San Luis Potosí, SLP</p>
+            <p><strong>Teléfono:</strong> +52 4443064364</p>
+            <p><strong>Email:</strong> Teredtam@yahoo.com</p>
+            <p><strong>Horario de atención:</strong> Lunes a Sabado 8:00–17:00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-content">
+        <p>&copy; 2025 Hotel Posada La Familia. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
